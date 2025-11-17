@@ -1,0 +1,158 @@
+{
+  "reading": [
+    {
+      "id": "read1",
+      "prompt": "Which statement about photosynthesis is true?",
+      "options": [
+        "Plants convert sunlight, water, and carbon dioxide into glucose.",
+        "Plants turn sound waves into starch."
+      ],
+      "correct_label": "A",
+      "correct_value": "Plants convert sunlight, water, and carbon dioxide into glucose."
+    },
+    {
+      "id": "read2",
+      "prompt": "Does the atomic number of an element equal the number of protons?",
+      "options": [
+        "Yes, atomic number counts protons.",
+        "No, it counts electrons."
+      ],
+      "correct_label": "A",
+      "correct_value": "Yes, atomic number counts protons."
+    },
+    {
+      "id": "read3",
+      "prompt": "Which of the following best describes entropy?",
+      "options": [
+        "A measure of disorder in a system.",
+        "A scale for electrical resistance."
+      ],
+      "correct_label": "A",
+      "correct_value": "A measure of disorder in a system."
+    },
+    {
+      "id": "read4",
+      "prompt": "Is basalt an igneous rock?",
+      "options": [
+        "Yes, it solidifies from lava.",
+        "No, it forms from plant matter."
+      ],
+      "correct_label": "A",
+      "correct_value": "Yes, it solidifies from lava."
+    },
+    {
+      "id": "read5",
+      "prompt": "Which statement about vaccines is accurate?",
+      "options": [
+        "They train the immune system to recognize pathogens.",
+        "They instantly cure bacterial infections."
+      ],
+      "correct_label": "A",
+      "correct_value": "They train the immune system to recognize pathogens."
+    },
+    {
+      "id": "read6",
+      "prompt": "Does the Richter scale measure earthquake magnitude?",
+      "options": [
+        "Yes, it quantifies seismic energy.",
+        "No, it describes wind speed."
+      ],
+      "correct_label": "A",
+      "correct_value": "Yes, it quantifies seismic energy."
+    }
+  ],
+  "coding": [
+    {
+      "id": "code1",
+      "prompt": "A Python loop sums numbers from 1 to 10 inclusive. What is the final sum?",
+      "answer": "55"
+    },
+    {
+      "id": "code2",
+      "prompt": "A script doubles an initial value of 3 three times. What value is returned?",
+      "answer": "24"
+    },
+    {
+      "id": "code3",
+      "prompt": "A function appends three items to an empty list and removes one. How many items remain?",
+      "answer": "2"
+    },
+    {
+      "id": "code4",
+      "prompt": "If a counter increases by 4 inside a loop that runs 5 times, what is the counter increase?",
+      "answer": "20"
+    },
+    {
+      "id": "code5",
+      "prompt": "An algorithm multiplies two matrices of size 2x2 filled with ones. What is the top-left entry?",
+      "answer": "2"
+    },
+    {
+      "id": "code6",
+      "prompt": "A regex replaces all digits in 'abc123' with '#'. How many # characters result?",
+      "answer": "3"
+    }
+  ],
+  "synthesis": [
+    {
+      "id": "syn1",
+      "prompt": "Choose the best slogan for a solar-powered backpack.",
+      "options": [
+        "Charge your path with sunshine.",
+        "Carry stones in silence."
+      ],
+      "correct_label": "A",
+      "correct_value": "Charge your path with sunshine."
+    },
+    {
+      "id": "syn2",
+      "prompt": "Pick the most novel metaphor describing quantum entanglement.",
+      "options": [
+        "It is like twins finishing each other's sentences across galaxies.",
+        "It is exactly like two shoes in a box."
+      ],
+      "correct_label": "A",
+      "correct_value": "It is like twins finishing each other's sentences across galaxies."
+    },
+    {
+      "id": "syn3",
+      "prompt": "Which completion best fits a pitch deck closing line about AI tutors?",
+      "options": [
+        "We build mentors that never sleep.",
+        "We sell rocks in bulk."
+      ],
+      "correct_label": "A",
+      "correct_value": "We build mentors that never sleep."
+    },
+    {
+      "id": "syn4",
+      "prompt": "Select the ending that keeps a futuristic city description novel yet grounded.",
+      "options": [
+        "Gardens climb radio towers, trading dew for surplus energy.",
+        "Everyone eats the same gray paste forever."
+      ],
+      "correct_label": "A",
+      "correct_value": "Gardens climb radio towers, trading dew for surplus energy."
+    },
+    {
+      "id": "syn5",
+      "prompt": "Choose the most compelling closing sentence for an ocean-cleanup grant.",
+      "options": [
+        "Every tide we turn now buys time for reefs yet to bloom.",
+        "Fish like nets, so we give them more."
+      ],
+      "correct_label": "A",
+      "correct_value": "Every tide we turn now buys time for reefs yet to bloom."
+    },
+    {
+      "id": "syn6",
+      "prompt": "Pick the idea that feels both actionable and imaginative for a climate-tech workshop.",
+      "options": [
+        "Teach drones to plant mangroves where tides whisper.",
+        "Ask everyone to hold their breath longer."
+      ],
+      "correct_label": "A",
+      "correct_value": "Teach drones to plant mangroves where tides whisper."
+    }
+  ]
+}

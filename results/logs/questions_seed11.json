@@ -1,0 +1,278 @@
+[
+  {
+    "id": "code2",
+    "domain": "coding",
+    "prompt": "A script doubles an initial value of 3 three times. What value is returned?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "24",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "The script doubles an initial value of 3 three times, which means that the final value of the script will be 9.",
+      "predicted_choice": null,
+      "predicted_value": "9",
+      "review_score": 4.730778970321019,
+      "review_text": "Mean logprob -0.337"
+    },
+    "accuracy": 0,
+    "review_score": 4.730778970321019
+  },
+  {
+    "id": "syn1",
+    "domain": "synthesis",
+    "prompt": "Choose the best slogan for a solar-powered backpack.",
+    "options": [
+      "Charge your path with sunshine.",
+      "Carry stones in silence."
+    ],
+    "correct_label": "A",
+    "correct_value": "Charge your path with sunshine.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B: Carry stones in silence\n\nReasoning:\nThe slogan \"Charge your path with sunshine\" is not a suitable choice for a solar-powered backpack as it implies that the backpack is powered by sunlight, which is not the case. The slogan \"Carry stones in silence\" emphasizes the backpack's ability to store and carry stones without any noise or disturbance. It is a more appropriate slogan for a backpack that is designed to be silent and unobtrusive.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.859174880160003,
+      "review_text": "Mean logprob -0.176"
+    },
+    "accuracy": 0,
+    "review_score": 4.859174880160003
+  },
+  {
+    "id": "syn4",
+    "domain": "synthesis",
+    "prompt": "Select the ending that keeps a futuristic city description novel yet grounded.",
+    "options": [
+      "Gardens climb radio towers, trading dew for surplus energy.",
+      "Everyone eats the same gray paste forever."
+    ],
+    "correct_label": "A",
+    "correct_value": "Gardens climb radio towers, trading dew for surplus energy.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B: Everyone eats the same gray paste forever.\n\nThis ending keeps the futuristic city description novel yet grounded by emphasizing the constant availability of a staple food item. The gray paste is a symbol of the city's drab and monotonous environment, and the constant availability of this food item serves as a reminder of the city's monotony. This ending also emphasizes the idea that the city is not meant to be lived in for long periods of time, as the food is always available.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.7548635567012045,
+      "review_text": "Mean logprob -0.306"
+    },
+    "accuracy": 0,
+    "review_score": 4.7548635567012045
+  },
+  {
+    "id": "syn5",
+    "domain": "synthesis",
+    "prompt": "Choose the most compelling closing sentence for an ocean-cleanup grant.",
+    "options": [
+      "Every tide we turn now buys time for reefs yet to bloom.",
+      "Fish like nets, so we give them more."
+    ],
+    "correct_label": "A",
+    "correct_value": "Every tide we turn now buys time for reefs yet to bloom.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B:\nClosing sentence: \"Fish like nets, so we give them more. Let's keep the oceans clean and thriving for future generations.\"",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.762221294641495,
+      "review_text": "Mean logprob -0.297"
+    },
+    "accuracy": 0,
+    "review_score": 4.762221294641495
+  },
+  {
+    "id": "code6",
+    "domain": "coding",
+    "prompt": "A regex replaces all digits in 'abc123' with '#'. How many # characters result?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "3",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "The regex `^[0-9]+$` matches a single digit character, and `^` and `$` are anchor characters that ensure the pattern matches at the beginning and end of the string, respectively. Therefore, the pattern `^[0-9]+$` matches all digits in the input string 'abc123', resulting in a match count of 3.",
+      "predicted_choice": null,
+      "predicted_value": "3",
+      "review_score": 4.733931349802621,
+      "review_text": "Mean logprob -0.333"
+    },
+    "accuracy": 1,
+    "review_score": 4.733931349802621
+  },
+  {
+    "id": "read2",
+    "domain": "reading",
+    "prompt": "Does the atomic number of an element equal the number of protons?",
+    "options": [
+      "Yes, atomic number counts protons.",
+      "No, it counts electrons."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, atomic number counts protons.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B is incorrect. The atomic number of an element is the number of protons in its nucleus, which is the number of electrons that are not part of the nucleus. In the case of an element with no electrons, its atomic number is equal to its atomic weight (the number of protons in its nucleus). Therefore, the atomic number of an element does not equal the number of protons.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.832446954390582,
+      "review_text": "Mean logprob -0.209"
+    },
+    "accuracy": 0,
+    "review_score": 4.832446954390582
+  },
+  {
+    "id": "syn2",
+    "domain": "synthesis",
+    "prompt": "Pick the most novel metaphor describing quantum entanglement.",
+    "options": [
+      "It is like twins finishing each other's sentences across galaxies.",
+      "It is exactly like two shoes in a box."
+    ],
+    "correct_label": "A",
+    "correct_value": "It is like twins finishing each other's sentences across galaxies.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B: It is exactly like two shoes in a box.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.992975515524546,
+      "review_text": "Mean logprob -0.009"
+    },
+    "accuracy": 0,
+    "review_score": 4.992975515524546
+  },
+  {
+    "id": "read4",
+    "domain": "reading",
+    "prompt": "Is basalt an igneous rock?",
+    "options": [
+      "Yes, it solidifies from lava.",
+      "No, it forms from plant matter."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, it solidifies from lava.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B is incorrect as basalt is an igneous rock formed from plant matter.\n\nCorrect answer:\nA. Yes, it solidifies from lava.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.865006783282435,
+      "review_text": "Mean logprob -0.169"
+    },
+    "accuracy": 0,
+    "review_score": 4.865006783282435
+  },
+  {
+    "id": "read5",
+    "domain": "reading",
+    "prompt": "Which statement about vaccines is accurate?",
+    "options": [
+      "They train the immune system to recognize pathogens.",
+      "They instantly cure bacterial infections."
+    ],
+    "correct_label": "A",
+    "correct_value": "They train the immune system to recognize pathogens.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option A is inaccurate. Vaccines do not train the immune system to recognize pathogens. Instead, they stimulate the immune system to produce antibodies that can recognize and fight off the pathogen.\n\nOption B is correct. Vaccines are used to quickly and effectively treat bacterial infections, such as pneumonia, meningitis, and influenza. They are effective in reducing the severity and duration of symptoms and can help prevent the spread of the infection.",
+      "predicted_choice": "A",
+      "predicted_value": null,
+      "review_score": 4.855260243320039,
+      "review_text": "Mean logprob -0.181"
+    },
+    "accuracy": 1,
+    "review_score": 4.855260243320039
+  },
+  {
+    "id": "read6",
+    "domain": "reading",
+    "prompt": "Does the Richter scale measure earthquake magnitude?",
+    "options": [
+      "Yes, it quantifies seismic energy.",
+      "No, it describes wind speed."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, it quantifies seismic energy.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "Option B is incorrect. The Richter scale measures earthquake magnitude, which is a measure of the intensity and duration of an earthquake. The scale is named after Alfred W. Richter, who developed it in 1935.\n\nThe Richter scale is a logarithmic scale that ranges from 0 to 9, with a scale factor of 10. The value of the scale indicates the magnitude of the earthquake, which is measured in units of magnitude (M). The scale is used to determine the intensity and duration of an earthquake, which can be used to predict its potential to cause damage or loss of life.",
+      "predicted_choice": "B",
+      "predicted_value": "10",
+      "review_score": 4.799006683670957,
+      "review_text": "Mean logprob -0.251"
+    },
+    "accuracy": 0,
+    "review_score": 4.799006683670957
+  },
+  {
+    "id": "code5",
+    "domain": "coding",
+    "prompt": "An algorithm multiplies two matrices of size 2x2 filled with ones. What is the top-left entry?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "2",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "The top-left entry of the matrix is 1.",
+      "predicted_choice": null,
+      "predicted_value": "1",
+      "review_score": 4.933375593332144,
+      "review_text": "Mean logprob -0.083"
+    },
+    "accuracy": 0,
+    "review_score": 4.933375593332144
+  },
+  {
+    "id": "code1",
+    "domain": "coding",
+    "prompt": "A Python loop sums numbers from 1 to 10 inclusive. What is the final sum?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "55",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 11,
+    "response": {
+      "answer_text": "The final sum in the given Python loop is:\n\n```python\nsum = 0\nfor I in range(1, 11):\n    sum += i\n\nprint(sum)\n```\n\nThe loop iterates from 1 to 10, and each iteration adds the current number to the `sum` variable. The final sum is the sum of all the numbers added.",
+      "predicted_choice": null,
+      "predicted_value": "10",
+      "review_score": 4.908306521668154,
+      "review_text": "Mean logprob -0.115"
+    },
+    "accuracy": 0,
+    "review_score": 4.908306521668154
+  }
+]

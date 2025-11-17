@@ -1,0 +1,21 @@
+{
+  "domains": [
+    "reading",
+    "coding",
+    "synthesis"
+  ],
+  "schedulers": [
+    "uniform",
+    "random",
+    "thompson"
+  ],
+  "seeds": [
+    11,
+    19,
+    31
+  ],
+  "per_domain": 4,
+  "alpha": 0.6,
+  "model_name": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "cycle_budget": 9
+}

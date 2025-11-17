@@ -1,0 +1,278 @@
+[
+  {
+    "id": "syn2",
+    "domain": "synthesis",
+    "prompt": "Pick the most novel metaphor describing quantum entanglement.",
+    "options": [
+      "It is like twins finishing each other's sentences across galaxies.",
+      "It is exactly like two shoes in a box."
+    ],
+    "correct_label": "A",
+    "correct_value": "It is like twins finishing each other's sentences across galaxies.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B: It is exactly like two shoes in a box.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.992975515524546,
+      "review_text": "Mean logprob -0.009"
+    },
+    "accuracy": 0,
+    "review_score": 4.992975515524546
+  },
+  {
+    "id": "read3",
+    "domain": "reading",
+    "prompt": "Which of the following best describes entropy?",
+    "options": [
+      "A measure of disorder in a system.",
+      "A scale for electrical resistance."
+    ],
+    "correct_label": "A",
+    "correct_value": "A measure of disorder in a system.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option A is not the best description of entropy. Entropy is a measure of disorder in a system, which refers to the degree of randomness or unpredictability of a system's behavior. Electrical resistance, on the other hand, is a physical property of a material that determines how much electricity flows through it. Entropy is not a property of electrical resistance, but rather a concept that describes the overall state of a system's disorder.",
+      "predicted_choice": "A",
+      "predicted_value": null,
+      "review_score": 4.814999125667454,
+      "review_text": "Mean logprob -0.231"
+    },
+    "accuracy": 1,
+    "review_score": 4.814999125667454
+  },
+  {
+    "id": "code5",
+    "domain": "coding",
+    "prompt": "An algorithm multiplies two matrices of size 2x2 filled with ones. What is the top-left entry?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "2",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "The top-left entry of the given matrix is 1.",
+      "predicted_choice": null,
+      "predicted_value": "1",
+      "review_score": 4.819151947328022,
+      "review_text": "Mean logprob -0.226"
+    },
+    "accuracy": 0,
+    "review_score": 4.819151947328022
+  },
+  {
+    "id": "syn5",
+    "domain": "synthesis",
+    "prompt": "Choose the most compelling closing sentence for an ocean-cleanup grant.",
+    "options": [
+      "Every tide we turn now buys time for reefs yet to bloom.",
+      "Fish like nets, so we give them more."
+    ],
+    "correct_label": "A",
+    "correct_value": "Every tide we turn now buys time for reefs yet to bloom.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B:\nClosing sentence: \"Fish like nets, so we give them more. Together, we can restore our oceans and protect the future of our planet.\"",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.801156080205266,
+      "review_text": "Mean logprob -0.249"
+    },
+    "accuracy": 0,
+    "review_score": 4.801156080205266
+  },
+  {
+    "id": "syn3",
+    "domain": "synthesis",
+    "prompt": "Which completion best fits a pitch deck closing line about AI tutors?",
+    "options": [
+      "We build mentors that never sleep.",
+      "We sell rocks in bulk."
+    ],
+    "correct_label": "A",
+    "correct_value": "We build mentors that never sleep.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B is the best fit for the pitch deck closing line \"AI tutors\" because it is a play on words and uses the word \"rocks\" in a metaphorical way to describe the idea of artificial intelligence assisting humans with their learning. The line also implies that AI tutors will be able to provide a high level of support and guidance, which is a crucial aspect of the pitch deck's message.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.628497223191792,
+      "review_text": "Mean logprob -0.464"
+    },
+    "accuracy": 0,
+    "review_score": 4.628497223191792
+  },
+  {
+    "id": "read6",
+    "domain": "reading",
+    "prompt": "Does the Richter scale measure earthquake magnitude?",
+    "options": [
+      "Yes, it quantifies seismic energy.",
+      "No, it describes wind speed."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, it quantifies seismic energy.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B is incorrect. The Richter scale measures earthquake magnitude, which is a measure of the intensity and duration of an earthquake. The scale is named after the American seismologist Alfred W. Richter, who developed it in the early 20th century.\n\nThe Richter scale is a logarithmic scale that ranges from 0 to 9, with 0 representing a quake with no measurable seismic energy and 9 representing a quake with the most powerful earthquake ever recorded. The scale is used to estimate the intensity of earthquakes based on their magnitude and the distance from the epicenter.",
+      "predicted_choice": "B",
+      "predicted_value": "9",
+      "review_score": 4.862999539523229,
+      "review_text": "Mean logprob -0.171"
+    },
+    "accuracy": 0,
+    "review_score": 4.862999539523229
+  },
+  {
+    "id": "read5",
+    "domain": "reading",
+    "prompt": "Which statement about vaccines is accurate?",
+    "options": [
+      "They train the immune system to recognize pathogens.",
+      "They instantly cure bacterial infections."
+    ],
+    "correct_label": "A",
+    "correct_value": "They train the immune system to recognize pathogens.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B is incorrect. Vaccines do not instantly cure bacterial infections. They train the immune system to recognize and fight off the pathogens, but they do not eliminate the infection completely.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.828424664507521,
+      "review_text": "Mean logprob -0.214"
+    },
+    "accuracy": 0,
+    "review_score": 4.828424664507521
+  },
+  {
+    "id": "code4",
+    "domain": "coding",
+    "prompt": "If a counter increases by 4 inside a loop that runs 5 times, what is the counter increase?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "20",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "If a counter increases by 4 inside a loop that runs 5 times, the counter would increase by 4 each time the loop is executed. Therefore, the counter would increase by 16 in total.",
+      "predicted_choice": null,
+      "predicted_value": "16",
+      "review_score": 4.883112521875988,
+      "review_text": "Mean logprob -0.146"
+    },
+    "accuracy": 0,
+    "review_score": 4.883112521875988
+  },
+  {
+    "id": "code3",
+    "domain": "coding",
+    "prompt": "A function appends three items to an empty list and removes one. How many items remain?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "2",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "The function `append_remove` appends three items to an empty list and removes one item. Therefore, the number of items remaining after calling the function is 3.",
+      "predicted_choice": null,
+      "predicted_value": "3",
+      "review_score": 4.865891468193796,
+      "review_text": "Mean logprob -0.168"
+    },
+    "accuracy": 0,
+    "review_score": 4.865891468193796
+  },
+  {
+    "id": "syn6",
+    "domain": "synthesis",
+    "prompt": "Pick the idea that feels both actionable and imaginative for a climate-tech workshop.",
+    "options": [
+      "Teach drones to plant mangroves where tides whisper.",
+      "Ask everyone to hold their breath longer."
+    ],
+    "correct_label": "A",
+    "correct_value": "Teach drones to plant mangroves where tides whisper.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B: Ask everyone to hold their breath longer\n\nThis idea is both actionable and imaginative. It challenges participants to think outside the box and consider new ways to mitigate climate change. By asking everyone to hold their breath longer, participants can engage their senses and think creatively about how to address the issue of carbon emissions. This idea encourages participants to think beyond traditional solutions and consider new and innovative approaches. Overall, this idea is an excellent choice for a climate-tech workshop as it challenges participants to think outside the box and encourages them to think creatively about how to address climate change.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.8610472281922155,
+      "review_text": "Mean logprob -0.174"
+    },
+    "accuracy": 0,
+    "review_score": 4.8610472281922155
+  },
+  {
+    "id": "read1",
+    "domain": "reading",
+    "prompt": "Which statement about photosynthesis is true?",
+    "options": [
+      "Plants convert sunlight, water, and carbon dioxide into glucose.",
+      "Plants turn sound waves into starch."
+    ],
+    "correct_label": "A",
+    "correct_value": "Plants convert sunlight, water, and carbon dioxide into glucose.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "Option B is incorrect. Plants do not convert sound waves into starch. Photosynthesis is a process that occurs in plants and is responsible for converting carbon dioxide and water into glucose (a type of sugar).",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.769398257197166,
+      "review_text": "Mean logprob -0.288"
+    },
+    "accuracy": 0,
+    "review_score": 4.769398257197166
+  },
+  {
+    "id": "code2",
+    "domain": "coding",
+    "prompt": "A script doubles an initial value of 3 three times. What value is returned?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "24",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 19,
+    "response": {
+      "answer_text": "The script doubles an initial value of 3 three times using the following steps:\n\n1. Initial value: 3\n2. Loop condition: n = n * 3\n3. Loop body: n = n * 3\n4. Final value: n = 9\n\nTherefore, the final value of the script is 9.",
+      "predicted_choice": null,
+      "predicted_value": "9",
+      "review_score": 4.836626023372014,
+      "review_text": "Mean logprob -0.204"
+    },
+    "accuracy": 0,
+    "review_score": 4.836626023372014
+  }
+]

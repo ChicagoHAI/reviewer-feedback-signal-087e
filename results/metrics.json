@@ -1,0 +1,77 @@
+{
+  "uniform": {
+    "per_seed": {
+      "11": {
+        "naa_total": 1.5782890364980058,
+        "naa_per_cycle": 0.17536544849977842,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.859949639626713
+      },
+      "19": {
+        "naa_total": 0.0,
+        "naa_per_cycle": 0.0,
+        "accuracy": 0.0,
+        "review_mean": 4.824704641413949
+      },
+      "31": {
+        "naa_total": 1.5640296715039472,
+        "naa_per_cycle": 0.17378107461154968,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.868101822112424
+      }
+    },
+    "naa_total_mean": 1.0474395693339844,
+    "naa_per_cycle_mean": 0.1163821743704427,
+    "accuracy_mean": 0.07407407407407407
+  },
+  "random": {
+    "per_seed": {
+      "11": {
+        "naa_total": 1.5782890364980058,
+        "naa_per_cycle": 0.17536544849977842,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.867530496665594
+      },
+      "19": {
+        "naa_total": 1.5722498688501179,
+        "naa_per_cycle": 0.17469442987223532,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.804929486985383
+      },
+      "31": {
+        "naa_total": 1.5640296715039472,
+        "naa_per_cycle": 0.17378107461154968,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.868195328349198
+      }
+    },
+    "naa_total_mean": 1.5715228589506902,
+    "naa_per_cycle_mean": 0.17461365099452114,
+    "accuracy_mean": 0.1111111111111111
+  },
+  "thompson": {
+    "per_seed": {
+      "11": {
+        "naa_total": 3.138378738968399,
+        "naa_per_cycle": 0.34870874877426655,
+        "accuracy": 0.2222222222222222,
+        "review_mean": 4.8568063124223935
+      },
+      "19": {
+        "naa_total": 0.0,
+        "naa_per_cycle": 0.0,
+        "accuracy": 0.0,
+        "review_mean": 4.827418108616194
+      },
+      "31": {
+        "naa_total": 1.5640296715039472,
+        "naa_per_cycle": 0.17378107461154968,
+        "accuracy": 0.1111111111111111,
+        "review_mean": 4.85664371151142
+      }
+    },
+    "naa_total_mean": 1.5674694701574488,
+    "naa_per_cycle_mean": 0.17416327446193874,
+    "accuracy_mean": 0.1111111111111111
+  }
+}

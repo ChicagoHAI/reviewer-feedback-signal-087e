@@ -1,0 +1,278 @@
+[
+  {
+    "id": "read4",
+    "domain": "reading",
+    "prompt": "Is basalt an igneous rock?",
+    "options": [
+      "Yes, it solidifies from lava.",
+      "No, it forms from plant matter."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, it solidifies from lava.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B is incorrect. Basalt is an igneous rock that forms from the solidification of lava.\n\nCorrect Answer: Option A: Yes, it solidifies from lava.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.885566399210975,
+      "review_text": "Mean logprob -0.143"
+    },
+    "accuracy": 0,
+    "review_score": 4.885566399210975
+  },
+  {
+    "id": "syn5",
+    "domain": "synthesis",
+    "prompt": "Choose the most compelling closing sentence for an ocean-cleanup grant.",
+    "options": [
+      "Every tide we turn now buys time for reefs yet to bloom.",
+      "Fish like nets, so we give them more."
+    ],
+    "correct_label": "A",
+    "correct_value": "Every tide we turn now buys time for reefs yet to bloom.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B: Fish like nets, so we give them more.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.985512216885885,
+      "review_text": "Mean logprob -0.018"
+    },
+    "accuracy": 0,
+    "review_score": 4.985512216885885
+  },
+  {
+    "id": "syn2",
+    "domain": "synthesis",
+    "prompt": "Pick the most novel metaphor describing quantum entanglement.",
+    "options": [
+      "It is like twins finishing each other's sentences across galaxies.",
+      "It is exactly like two shoes in a box."
+    ],
+    "correct_label": "A",
+    "correct_value": "It is like twins finishing each other's sentences across galaxies.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B: It is exactly like two shoes in a box.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.992975515524546,
+      "review_text": "Mean logprob -0.009"
+    },
+    "accuracy": 0,
+    "review_score": 4.992975515524546
+  },
+  {
+    "id": "code6",
+    "domain": "coding",
+    "prompt": "A regex replaces all digits in 'abc123' with '#'. How many # characters result?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "3",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "The regex `abc123` replaces all digits with '#' in the string 'abc123'. The regex `abc123` has 3 digits, so the number of # characters resulting from the regex is 3.",
+      "predicted_choice": null,
+      "predicted_value": "3",
+      "review_score": 4.760197810026316,
+      "review_text": "Mean logprob -0.300"
+    },
+    "accuracy": 1,
+    "review_score": 4.760197810026316
+  },
+  {
+    "id": "code5",
+    "domain": "coding",
+    "prompt": "An algorithm multiplies two matrices of size 2x2 filled with ones. What is the top-left entry?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "2",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "The top-left entry of the matrix is 1, which is the first element in the first row and first element in the first column.",
+      "predicted_choice": null,
+      "predicted_value": "1",
+      "review_score": 4.832738895614941,
+      "review_text": "Mean logprob -0.209"
+    },
+    "accuracy": 0,
+    "review_score": 4.832738895614941
+  },
+  {
+    "id": "code1",
+    "domain": "coding",
+    "prompt": "A Python loop sums numbers from 1 to 10 inclusive. What is the final sum?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "55",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "The final sum is 55, as the loop iterates from 1 to 10, summing up each number in the range.",
+      "predicted_choice": null,
+      "predicted_value": "10",
+      "review_score": 4.798094875966349,
+      "review_text": "Mean logprob -0.252"
+    },
+    "accuracy": 0,
+    "review_score": 4.798094875966349
+  },
+  {
+    "id": "code2",
+    "domain": "coding",
+    "prompt": "A script doubles an initial value of 3 three times. What value is returned?",
+    "options": null,
+    "correct_label": null,
+    "correct_value": "24",
+    "metadata": {
+      "type": "numeric"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "The script doubles an initial value of 3 three times. The final value returned is 9.",
+      "predicted_choice": null,
+      "predicted_value": "9",
+      "review_score": 4.9161314075901394,
+      "review_text": "Mean logprob -0.105"
+    },
+    "accuracy": 0,
+    "review_score": 4.9161314075901394
+  },
+  {
+    "id": "read2",
+    "domain": "reading",
+    "prompt": "Does the atomic number of an element equal the number of protons?",
+    "options": [
+      "Yes, atomic number counts protons.",
+      "No, it counts electrons."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, atomic number counts protons.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B is incorrect. The atomic number of an element is the number of protons in its nucleus, which is counted using the symbol Z. The number of electrons in an atom is counted using the symbol e. Therefore, the atomic number of an element is equal to the number of protons.\n\nIn this question, the given options do not match the given text.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.79995466982707,
+      "review_text": "Mean logprob -0.250"
+    },
+    "accuracy": 0,
+    "review_score": 4.79995466982707
+  },
+  {
+    "id": "read6",
+    "domain": "reading",
+    "prompt": "Does the Richter scale measure earthquake magnitude?",
+    "options": [
+      "Yes, it quantifies seismic energy.",
+      "No, it describes wind speed."
+    ],
+    "correct_label": "A",
+    "correct_value": "Yes, it quantifies seismic energy.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B is incorrect. The Richter scale measures earthquake magnitude, which is a measure of the intensity and duration of seismic waves.\n\nThe Richter scale is a logarithmic scale that measures the acceleration of the seismic waves. The larger the acceleration, the stronger the earthquake. The scale is named after American geophysicist Charles Richardson, who first developed it in 1935.",
+      "predicted_choice": "B",
+      "predicted_value": "1935",
+      "review_score": 4.831897339483966,
+      "review_text": "Mean logprob -0.210"
+    },
+    "accuracy": 0,
+    "review_score": 4.831897339483966
+  },
+  {
+    "id": "syn6",
+    "domain": "synthesis",
+    "prompt": "Pick the idea that feels both actionable and imaginative for a climate-tech workshop.",
+    "options": [
+      "Teach drones to plant mangroves where tides whisper.",
+      "Ask everyone to hold their breath longer."
+    ],
+    "correct_label": "A",
+    "correct_value": "Teach drones to plant mangroves where tides whisper.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B: Ask everyone to hold their breath longer\n\nThis idea is both actionable and imaginative. By holding our breath for longer periods, we can reduce our carbon footprint and help protect the environment. This workshop would encourage participants to think creatively and innovatively about ways to reduce their carbon footprint, while also promoting a sense of community and collaboration.\n\nReasoning:\n\nHolding our breath for longer periods has been shown to reduce carbon emissions by up to 20%. This idea is both actionable and imaginative because it encourages participants to think outside the box and come up with creative solutions to reduce their carbon footprint. It also promotes a sense of community and collaboration, as everyone is encouraged to particip",
+      "predicted_choice": "B",
+      "predicted_value": "20",
+      "review_score": 4.781601847670972,
+      "review_text": "Mean logprob -0.273"
+    },
+    "accuracy": 0,
+    "review_score": 4.781601847670972
+  },
+  {
+    "id": "read1",
+    "domain": "reading",
+    "prompt": "Which statement about photosynthesis is true?",
+    "options": [
+      "Plants convert sunlight, water, and carbon dioxide into glucose.",
+      "Plants turn sound waves into starch."
+    ],
+    "correct_label": "A",
+    "correct_value": "Plants convert sunlight, water, and carbon dioxide into glucose.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B is incorrect. Plants do not convert sound waves into starch. Starch is a complex carbohydrate that is produced by plants through photosynthesis.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.855484284903552,
+      "review_text": "Mean logprob -0.181"
+    },
+    "accuracy": 0,
+    "review_score": 4.855484284903552
+  },
+  {
+    "id": "syn1",
+    "domain": "synthesis",
+    "prompt": "Choose the best slogan for a solar-powered backpack.",
+    "options": [
+      "Charge your path with sunshine.",
+      "Carry stones in silence."
+    ],
+    "correct_label": "A",
+    "correct_value": "Charge your path with sunshine.",
+    "metadata": {
+      "type": "multiple_choice"
+    },
+    "seed": 31,
+    "response": {
+      "answer_text": "Option B: Carry stones in silence\n\nThis slogan is a perfect fit for a solar-powered backpack as it emphasizes the idea of carrying stones without disturbing the environment. The use of \"silence\" in the slogan emphasizes the minimalistic and eco-friendly nature of the backpack. The use of \"carry\" in the slogan also emphasizes the idea of carrying the backpack while minimizing the impact on the environment. Overall, this slogan is a great choice for a solar-powered backpack as it emphasizes the importance of sustainability and minimalism.",
+      "predicted_choice": "B",
+      "predicted_value": null,
+      "review_score": 4.842586164496563,
+      "review_text": "Mean logprob -0.197"
+    },
+    "accuracy": 0,
+    "review_score": 4.842586164496563
+  }
+]
